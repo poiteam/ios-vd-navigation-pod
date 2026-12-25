@@ -10,11 +10,11 @@ PoilabsVdNavigation is distributed with Swift Package Manager. CocoaPods is no l
 
 1. In Xcode, select **File > Add Package Dependencies...**
 2. Enter the repository URL: `https://github.com/poiteam/ios-vd-navigation-pod.git`
-3. Choose **Exact Version** `7.3.0` and add the **PoilabsVdNavigation** product to your app target.
+3. Choose **Exact Version** `7.4.0` and add the **PoilabsVdNavigation** product to your app target.
 
 All required dependencies (PoilabsPositioning, PoilabsSdkAnalytics, PoilabsCore) are defined in the package and installed automatically. You do not need to add anything else.
 
-**Using with PoilabsNavigation:** PoilabsVdNavigation 7.3.0 and PoilabsNavigation 7.3.5 use the same dependency versions. Add both packages to the same app with SPM; nothing else is needed. Do not keep both SDKs open at the same time: they use the same positioning and Bluetooth scanning, so close one SDK screen before you open the other.
+**Using with PoilabsNavigation:** PoilabsVdNavigation 7.4.0 requires PoilabsPositioning 1.2.2, while PoilabsNavigation 7.3.5 requires 1.2.0, so these two versions cannot be added to the same app. If you use both SDKs, use PoilabsVdNavigation 7.3.0 with PoilabsNavigation 7.3.5 until a PoilabsNavigation version that uses PoilabsPositioning 1.2.2 is released. Do not keep both SDKs open at the same time: they use the same positioning and Bluetooth scanning, so close one SDK screen before you open the other.
 
 > SPM installation is supported from 7.2.1. Earlier versions crash on launch when installed with SPM.
 

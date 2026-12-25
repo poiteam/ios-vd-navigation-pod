@@ -16,7 +16,7 @@ s.name = "PoilabsVdNavigation"
 s.summary = "Poilabs Indoor Navigation Framework"
 
 #2
-s.version = "7.3.0"
+s.version = "7.4.0"
 
 # 3
 s.license = { :type => "Proprietary", :file => "LICENSE" }
@@ -34,7 +34,7 @@ s.source = { :git => "https://github.com/poiteam/ios-vd-navigation-pod.git",
 
 s.ios.vendored_frameworks = 'PoilabsVdNavigationUI.xcframework', 'PoilabsVdNavigationCore.xcframework'
 s.resources = 'Sources/PoilabsVdNavigationResources/PoilabsVdNavigationBundle.bundle'
-s.dependency 'PoilabsPositioning', '1.2.0'
+s.dependency 'PoilabsPositioning', '1.2.2'
 s.dependency 'PoilabsSdkAnalytics', '1.0.15'
 s.dependency 'PoilabsCore', '1.0.17'
 end
